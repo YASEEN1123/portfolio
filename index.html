@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Shaik Yaseen Portfolio</title>
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#f5f7fb;
+color:#333;
+}
+
+/* NAVBAR */
+
+header{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 80px;
+background:white;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+position:sticky;
+top:0;
+}
+
+header h2{
+color:#5f27cd;
+}
+
+nav a{
+margin:0 15px;
+text-decoration:none;
+font-weight:500;
+color:#333;
+}
+
+/* HERO */
+
+.hero{
+height:500px;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(120deg,#5f27cd,#341f97);
+color:white;
+}
+
+.hero h1{
+font-size:50px;
+}
+
+.hero p{
+margin-top:15px;
+font-size:18px;
+}
+
+.hero button{
+margin-top:25px;
+padding:12px 25px;
+border:none;
+background:white;
+color:#5f27cd;
+font-weight:bold;
+border-radius:30px;
+cursor:pointer;
+}
+
+/* SECTIONS */
+
+.section{
+padding:70px 80px;
+text-align:center;
+}
+
+.section h2{
+font-size:32px;
+margin-bottom:20px;
+}
+
+/* SKILLS */
+
+.skills{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:15px;
+margin-top:20px;
+}
+
+.skill{
+background:white;
+padding:12px 20px;
+border-radius:8px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* PROJECTS */
+
+.projects{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.project-card{
+background:white;
+border-radius:10px;
+padding:25px;
+box-shadow:0 5px 15px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.project-card:hover{
+transform:translateY(-10px);
+}
+
+.project-card i{
+font-size:35px;
+color:#5f27cd;
+margin-bottom:15px;
+}
+
+/* CONTACT */
+
+.contact{
+background:#5f27cd;
+color:white;
+padding:60px;
+text-align:center;
+}
+
+.social{
+margin-top:20px;
+}
+
+.social a{
+color:white;
+font-size:25px;
+margin:10px;
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+
+<h2>Shaik Yaseen</h2>
+
+<nav>
+<a href="#">Home</a>
+<a href="#about">About</a>
+<a href="#projects">Projects</a>
+<a href="#contact">Contact</a>
+</nav>
+
+</header>
+
+<div class="hero">
+
+<h1>Hello, I'm Shaik Yaseen</h1>
+
+<p>Python Developer • React Developer • AWS Enthusiast</p>
+
+<button>View Projects</button>
+
+</div>
+
+<section class="section" id="about">
+
+<h2>About Me</h2>
+
+<p>
+Computer Science graduate passionate about building modern web applications
+using Python, JavaScript, React and AWS cloud technologies.
+</p>
+
+</section>
+
+<section class="section">
+
+<h2>Skills</h2>
+
+<div class="skills">
+
+<div class="skill"><i class="fab fa-python"></i> Python</div>
+<div class="skill"><i class="fab fa-js"></i> JavaScript</div>
+<div class="skill"><i class="fab fa-react"></i> React</div>
+<div class="skill"><i class="fab fa-aws"></i> AWS</div>
+<div class="skill"><i class="fas fa-database"></i> MySQL</div>
+<div class="skill"><i class="fab fa-html5"></i> HTML</div>
+<div class="skill"><i class="fab fa-css3"></i> CSS</div>
+
+</div>
+
+</section>
+
+<section class="section" id="projects">
+
+<h2>Projects</h2>
+
+<div class="projects">
+
+<div class="project-card">
+
+<i class="fas fa-comments"></i>
+
+<h3>AWS Real Time Chat</h3>
+
+<p>
+Serverless chat application built with API Gateway WebSockets,
+Lambda and DynamoDB.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<i class="fas fa-globe"></i>
+
+<h3>Vaaradhi Website</h3>
+
+<p>
+Responsive website built using HTML, CSS and JavaScript and
+deployed on Netlify.
+</p>
+
+</div>
+
+<div class="project-card">
+
+<i class="fas fa-robot"></i>
+
+<h3>YOLOv3 Object Detection</h3>
+
+<p>
+Real time object detection system using YOLOv3 deep learning model.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="contact" id="contact">
+
+<h2>Contact</h2>
+
+<p>Email: skyaseen123gdl@gmail.com</p>
+<p>Phone: 9347460249</p>
+
+<div class="social">
+
+<a href="#"><i class="fab fa-linkedin"></i></a>
+<a href="#"><i class="fab fa-github"></i></a>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Shaik Yaseen</p>
+
+</footer>
+
+</body>
+</html>
